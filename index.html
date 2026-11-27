@@ -1,0 +1,960 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gaslaris — Jasa Pembuatan Landing Page UMKM Siap Iklan & WhatsApp</title>
+  <meta name="description" content="Bikin landing page UMKM ringan, cepat dibuka 1-2 detik di HP, tanpa biaya bulanan, dan langsung terhubung ke WhatsApp. Promo Akhir Tahun Rp 299.000." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --navy: #0B2545;
+      --navy-dark: #071930;
+      --blue-mid: #1D63B8;
+      --sky: #EBF5FF;
+      --sky-border: #C7E2FF;
+      --white: #FFFFFF;
+      --slate: #475569;
+      --text-dark: #0F172A;
+      --orange: #F97316;
+      --orange-hover: #EA580C;
+      --green-wa: #16A34A;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+      color: var(--text-dark);
+      background-color: var(--white);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* NAVBAR */
+    header {
+      background: var(--navy);
+      color: var(--white);
+      padding: 16px 0;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .nav-wrap {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .brand {
+      font-size: 1.35rem;
+      font-weight: 800;
+      letter-spacing: -0.5px;
+      color: var(--white);
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .brand span {
+      color: var(--orange);
+    }
+
+    .nav-cta {
+      background: var(--orange);
+      color: var(--white);
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.85rem;
+      padding: 9px 16px;
+      border-radius: 8px;
+      transition: background 0.2s;
+    }
+
+    .nav-cta:hover {
+      background: var(--orange-hover);
+    }
+
+    /* HERO */
+    .hero {
+      background: linear-gradient(160deg, var(--navy) 0%, var(--navy-dark) 100%);
+      color: var(--white);
+      padding: 56px 0 64px;
+      text-align: center;
+    }
+
+    .badge-promo {
+      display: inline-block;
+      background: rgba(249, 115, 22, 0.18);
+      border: 1px solid rgba(249, 115, 22, 0.5);
+      color: #FDBA74;
+      font-size: 0.8rem;
+      font-weight: 700;
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 18px;
+      letter-spacing: 0.3px;
+    }
+
+    .hero h1 {
+      font-size: clamp(1.75rem, 4.5vw, 2.75rem);
+      font-weight: 800;
+      line-height: 1.2;
+      margin-bottom: 16px;
+      letter-spacing: -0.6px;
+    }
+
+    .hero h1 span {
+      color: #60A5FA;
+    }
+
+    .hero p {
+      font-size: 1.02rem;
+      color: #CBD5E1;
+      max-width: 650px;
+      margin: 0 auto 28px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+      margin-bottom: 32px;
+    }
+
+    .btn-primary {
+      background: var(--orange);
+      color: var(--white);
+      text-decoration: none;
+      font-weight: 800;
+      font-size: 1rem;
+      padding: 15px 26px;
+      border-radius: 10px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      box-shadow: 0 10px 24px rgba(249, 115, 22, 0.32);
+      transition: transform 0.15s, background 0.2s;
+      border: none;
+      cursor: pointer;
+    }
+
+    .btn-primary:hover {
+      background: var(--orange-hover);
+      transform: translateY(-2px);
+    }
+
+    .btn-secondary {
+      background: rgba(255, 255, 255, 0.1);
+      color: var(--white);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.95rem;
+      padding: 14px 22px;
+      border-radius: 10px;
+      transition: background 0.2s;
+    }
+
+    .btn-secondary:hover {
+      background: rgba(255, 255, 255, 0.18);
+    }
+
+    .hero-metrics {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      max-width: 680px;
+      margin: 0 auto;
+      padding-top: 24px;
+      border-top: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    .metric-item strong {
+      display: block;
+      font-size: 1.25rem;
+      color: var(--white);
+      font-weight: 800;
+    }
+
+    .metric-item span {
+      font-size: 0.8rem;
+      color: #93C5FD;
+    }
+
+    /* SECTION COMMON */
+    section {
+      padding: 60px 0;
+    }
+
+    .section-head {
+      text-align: center;
+      margin-bottom: 40px;
+    }
+
+    .section-tag {
+      display: inline-block;
+      background: var(--sky);
+      color: var(--blue-mid);
+      font-weight: 700;
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      padding: 5px 12px;
+      border-radius: 6px;
+      margin-bottom: 10px;
+    }
+
+    .section-head h2 {
+      font-size: clamp(1.45rem, 3.5vw, 2rem);
+      color: var(--navy);
+      font-weight: 800;
+      margin-bottom: 10px;
+      letter-spacing: -0.4px;
+    }
+
+    .section-head p {
+      color: var(--slate);
+      max-width: 600px;
+      margin: 0 auto;
+      font-size: 0.96rem;
+    }
+
+    /* KEUNGGULAN */
+    .bg-sky {
+      background-color: var(--sky);
+    }
+
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: var(--white);
+      border: 1px solid var(--sky-border);
+      border-radius: 14px;
+      padding: 24px;
+      box-shadow: 0 4px 14px rgba(11, 37, 69, 0.04);
+    }
+
+    .card-icon {
+      width: 44px;
+      height: 44px;
+      background: var(--sky);
+      color: var(--blue-mid);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: 1.2rem;
+      margin-bottom: 14px;
+    }
+
+    .card h3 {
+      font-size: 1.08rem;
+      color: var(--navy);
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+
+    .card p {
+      font-size: 0.9rem;
+      color: var(--slate);
+    }
+
+    /* PORTOFOLIO CASE STUDY */
+    .portfolio-box {
+      background: var(--white);
+      border: 2px solid var(--sky-border);
+      border-radius: 18px;
+      overflow: hidden;
+      box-shadow: 0 12px 32px rgba(11, 37, 69, 0.07);
+    }
+
+    .portfolio-top {
+      background: var(--navy);
+      color: var(--white);
+      padding: 18px 24px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .portfolio-top .tag-live {
+      background: #16A34A;
+      color: var(--white);
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+
+    .portfolio-body {
+      padding: 28px 24px;
+      display: grid;
+      grid-template-columns: 1fr 1.15fr;
+      gap: 28px;
+      align-items: center;
+    }
+
+    /* Mockup Preview Card */
+    .phone-frame {
+      background: #F8FAFC;
+      border: 2px solid #CBD5E1;
+      border-radius: 22px;
+      padding: 14px;
+      box-shadow: 0 10px 25px rgba(15, 23, 42, 0.08);
+    }
+
+    .browser-bar {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      background: #E2E8F0;
+      padding: 8px 12px;
+      border-radius: 10px;
+      margin-bottom: 12px;
+      font-size: 0.72rem;
+      color: #334155;
+      overflow: hidden;
+      white-space: nowrap;
+      text-overflow: ellipsis;
+    }
+
+    .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #94A3B8;
+      flex-shrink: 0;
+    }
+
+    .mini-lp {
+      background: #111827;
+      color: var(--white);
+      border-radius: 12px;
+      padding: 18px;
+      text-align: center;
+    }
+
+    .mini-lp-badge {
+      display: inline-block;
+      background: var(--orange);
+      color: var(--white);
+      font-size: 0.68rem;
+      font-weight: 800;
+      padding: 3px 9px;
+      border-radius: 4px;
+      margin-bottom: 8px;
+    }
+
+    .mini-lp h4 {
+      font-size: 1.05rem;
+      font-weight: 800;
+      margin-bottom: 6px;
+    }
+
+    .mini-lp p {
+      font-size: 0.78rem;
+      color: #D1D5DB;
+      margin-bottom: 14px;
+    }
+
+    .mini-packages {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 6px;
+      margin-bottom: 14px;
+    }
+
+    .mini-pkg {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: 8px;
+      padding: 8px 4px;
+      font-size: 0.7rem;
+    }
+
+    .mini-pkg strong {
+      display: block;
+      color: #FDBA74;
+      font-size: 0.78rem;
+    }
+
+    .mini-wa-btn {
+      display: block;
+      background: var(--green-wa);
+      color: var(--white);
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 9px;
+      border-radius: 8px;
+      text-decoration: none;
+    }
+
+    .portfolio-info h3 {
+      font-size: 1.35rem;
+      color: var(--navy);
+      font-weight: 800;
+      margin-bottom: 8px;
+    }
+
+    .portfolio-meta {
+      font-size: 0.85rem;
+      color: var(--blue-mid);
+      font-weight: 700;
+      margin-bottom: 14px;
+    }
+
+    .portfolio-desc {
+      font-size: 0.93rem;
+      color: var(--slate);
+      margin-bottom: 16px;
+    }
+
+    .check-list {
+      list-style: none;
+      margin-bottom: 22px;
+    }
+
+    .check-list li {
+      position: relative;
+      padding-left: 24px;
+      font-size: 0.9rem;
+      color: var(--text-dark);
+      margin-bottom: 8px;
+      font-weight: 500;
+    }
+
+    .check-list li::before {
+      content: "✓";
+      position: absolute;
+      left: 0;
+      top: 0;
+      color: var(--blue-mid);
+      font-weight: 800;
+    }
+
+    .btn-demo {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--navy);
+      color: var(--white);
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.9rem;
+      padding: 12px 20px;
+      border-radius: 10px;
+      transition: background 0.2s;
+    }
+
+    .btn-demo:hover {
+      background: var(--blue-mid);
+    }
+
+    /* ALUR KERJA */
+    .steps-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 16px;
+    }
+
+    .step-card {
+      background: var(--white);
+      border: 1px solid var(--sky-border);
+      border-radius: 12px;
+      padding: 20px;
+    }
+
+    .step-num {
+      display: inline-block;
+      background: var(--navy);
+      color: var(--white);
+      font-weight: 800;
+      font-size: 0.8rem;
+      padding: 4px 10px;
+      border-radius: 6px;
+      margin-bottom: 10px;
+    }
+
+    .step-card h4 {
+      font-size: 1rem;
+      color: var(--navy);
+      margin-bottom: 6px;
+    }
+
+    .step-card p {
+      font-size: 0.86rem;
+      color: var(--slate);
+    }
+
+    /* PRICING PROMO */
+    .pricing-card {
+      max-width: 540px;
+      margin: 0 auto;
+      background: var(--white);
+      border: 2px solid var(--blue-mid);
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 18px 40px rgba(11, 37, 69, 0.12);
+    }
+
+    .pricing-header {
+      background: linear-gradient(135deg, var(--navy) 0%, var(--blue-mid) 100%);
+      color: var(--white);
+      padding: 28px 24px;
+      text-align: center;
+    }
+
+    .promo-ribbon {
+      display: inline-block;
+      background: var(--orange);
+      color: var(--white);
+      font-size: 0.78rem;
+      font-weight: 800;
+      padding: 5px 14px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+    }
+
+    .pricing-header h3 {
+      font-size: 1.4rem;
+      font-weight: 800;
+      margin-bottom: 12px;
+    }
+
+    .price-old {
+      font-size: 1.05rem;
+      color: #CBD5E1;
+      text-decoration: line-through;
+      margin-bottom: 2px;
+    }
+
+    .price-now {
+      font-size: 2.6rem;
+      font-weight: 800;
+      color: var(--white);
+      line-height: 1.1;
+      margin-bottom: 6px;
+    }
+
+    .price-note {
+      font-size: 0.84rem;
+      color: #BAE6FD;
+      font-weight: 600;
+    }
+
+    .pricing-body {
+      padding: 28px 24px;
+    }
+
+    .pricing-list {
+      list-style: none;
+      margin-bottom: 24px;
+    }
+
+    .pricing-list li {
+      padding: 10px 0 10px 28px;
+      border-bottom: 1px solid #F1F5F9;
+      position: relative;
+      font-size: 0.93rem;
+      font-weight: 500;
+    }
+
+    .pricing-list li:last-child {
+      border-bottom: none;
+    }
+
+    .pricing-list li::before {
+      content: "✔";
+      position: absolute;
+      left: 0;
+      color: var(--orange);
+      font-weight: 800;
+    }
+
+    /* ORDER FORM */
+    .order-box {
+      max-width: 580px;
+      margin: 0 auto;
+      background: var(--white);
+      border: 1px solid var(--sky-border);
+      border-radius: 18px;
+      padding: 28px 24px;
+      box-shadow: 0 10px 28px rgba(11, 37, 69, 0.06);
+    }
+
+    .form-group {
+      margin-bottom: 16px;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 0.88rem;
+      font-weight: 700;
+      color: var(--navy);
+      margin-bottom: 6px;
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      padding: 12px 14px;
+      border: 1.5px solid #CBD5E1;
+      border-radius: 10px;
+      font-family: inherit;
+      font-size: 0.95rem;
+      color: var(--text-dark);
+      transition: border-color 0.2s;
+    }
+
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      outline: none;
+      border-color: var(--blue-mid);
+    }
+
+    .btn-submit {
+      width: 100%;
+      background: var(--orange);
+      color: var(--white);
+      font-size: 1.02rem;
+      font-weight: 800;
+      padding: 16px;
+      border: none;
+      border-radius: 12px;
+      cursor: pointer;
+      box-shadow: 0 10px 22px rgba(249, 115, 22, 0.28);
+      transition: background 0.2s;
+    }
+
+    .btn-submit:hover {
+      background: var(--orange-hover);
+    }
+
+    .form-helper {
+      text-align: center;
+      font-size: 0.8rem;
+      color: var(--slate);
+      margin-top: 10px;
+    }
+
+    /* FOOTER */
+    footer {
+      background: var(--navy-dark);
+      color: #94A3B8;
+      text-align: center;
+      padding: 28px 20px;
+      font-size: 0.85rem;
+    }
+
+    footer strong {
+      color: var(--white);
+    }
+
+    @media (max-width: 768px) {
+      .portfolio-body {
+        grid-template-columns: 1fr;
+      }
+      .hero-metrics {
+        grid-template-columns: 1fr;
+        gap: 14px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <div class="container nav-wrap">
+      <a href="#" class="brand">Gas<span>laris</span></a>
+      <a href="#order" class="nav-cta">Ambil Promo 299rb</a>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero">
+    <div class="container">
+      <div class="badge-promo">🔥 PROMO AKHIR TAHUN — HEMAT Rp 200.000</div>
+      <h1>Landing Page UMKM <span>Super Cepat</span>, Siap Iklan & Langsung Masuk WhatsApp</h1>
+      <p>Tingkatkan kepercayaan calon pembeli dengan halaman penjualan khusus yang ringan dibuka di HP (1–2 detik langsung muncul), tanpa biaya sewa bulanan, dan fokus bikin closing.</p>
+      <div class="hero-actions">
+        <a href="#order" class="btn-primary">Pesan Sekarang — Rp 299.000</a>
+        <a href="#portofolio" class="btn-secondary">Lihat Contoh Hasil</a>
+      </div>
+      <div class="hero-metrics">
+        <div class="metric-item">
+          <strong>1–2 Detik</strong>
+          <span>Akses Instan di HP Pembeli</span>
+        </div>
+        <div class="metric-item">
+          <strong>Rp 0 / Bulan</strong>
+          <span>Tanpa Biaya Langganan Bulanan</span>
+        </div>
+        <div class="metric-item">
+          <strong>100% Fokus WA</strong>
+          <span>Form Order Otomatis ke Chat</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- KEUNGGULAN -->
+  <section class="bg-sky">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag">Kenapa Pakai Gaslaris?</span>
+        <h2>Dirancang Khusus untuk Pelaku UMKM & Peiklan WhatsApp</h2>
+        <p>Bukan sekadar link bio biasa—halaman ini disusun dengan alur penawaran yang memandu pengunjung sampai klik beli.</p>
+      </div>
+      <div class="grid-3">
+        <div class="card">
+          <div class="card-icon">⚡</div>
+          <h3>Anti Lemot (1–2 Detik Terbuka)</h3>
+          <p>Struktur halaman ringan dan bersih sehingga calon pembeli dari iklan Facebook/Instagram Ads tidak kabur sebelum halaman tampil.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">📲</div>
+          <h3>Form Order Otomatis ke WA</h3>
+          <p>Pembeli tinggal isi nama, pilih paket produk, lalu data pesanan otomatis tersusun rapi saat masuk ke WhatsApp Anda.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">💰</div>
+          <h3>Sekali Bayar, Tanpa Biaya Bulanan</h3>
+          <p>Hemat pengeluaran rutin UMKM. Cukup sekali bayar pembuatan di awal, halaman siap dipakai terus untuk jualan dan promosi.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PORTOFOLIO UNGGULAN -->
+  <section id="portofolio">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag">Portofolio Nyata</span>
+        <h2>Contoh Halaman Penjualan yang Sudah Aktif</h2>
+        <p>Silakan klik langsung link demo di bawah ini untuk merasakan kecepatan akses dan alur pemesanannya dari HP Anda.</p>
+      </div>
+
+      <div class="portfolio-box">
+        <div class="portfolio-top">
+          <strong>STUDI KASUS #01 — PRODUK FISIK & KEBUTUHAN USAHA</strong>
+          <span class="tag-live">● LIVE & AKTIF</span>
+        </div>
+        <div class="portfolio-body">
+          <!-- Visual Mockup Preview -->
+          <div class="phone-frame">
+            <div class="browser-bar">
+              <span class="dot"></span>
+              <span class="dot"></span>
+              <span class="dot"></span>
+              <span>nirwanadi08-create.github.io/Stripmax/</span>
+            </div>
+            <div class="mini-lp">
+              <span class="mini-lp-badge">SOLUSI BENGKEL SABLON</span>
+              <h4>STRIPMAX — Emulsion Remover</h4>
+              <p>Rontokkan afdruk membandel lebih cepat, hemat tenaga, dan aman untuk screen.</p>
+              <div class="mini-packages">
+                <div class="mini-pkg">Paket Coba<strong>Rp 35.000</strong></div>
+                <div class="mini-pkg">Paket Bengkel<strong>Rp 60.000</strong></div>
+                <div class="mini-pkg">Paket Juragan<strong>Rp 105.000</strong></div>
+              </div>
+              <a href="https://nirwanadi08-create.github.io/Stripmax/" target="_blank" rel="noopener" class="mini-wa-btn">Buka Halaman Asli Stripmax ↗</a>
+            </div>
+          </div>
+
+          <!-- Penjelasan Case Study -->
+          <div class="portfolio-info">
+            <h3>STRIPMAX — Emulsion Remover</h3>
+            <div class="portfolio-meta">Kategori: Produk Fisik / Perlengkapan Bengkel Sablon</div>
+            <p class="portfolio-desc">
+              Halaman penawaran khusus untuk iklan <em>Click-to-WhatsApp</em> dan promosi grup komunitas. Dirancang agar calon pembeli langsung melihat manfaat utama, pilihan paket hemat, hingga opsi bayar di tempat (COD).
+            </p>
+            <ul class="check-list">
+              <li>Tampilan kontras & tegas yang membangun kepercayaan produk</li>
+              <li>Struktur 3 paket harga untuk mendorong nilai belanja lebih besar</li>
+              <li>Form pemesanan instan langsung terhubung ke WhatsApp penjual</li>
+              <li>Waktu muat super cepat tanpa halaman perantara</li>
+            </ul>
+            <a href="https://nirwanadi08-create.github.io/Stripmax/" target="_blank" rel="noopener" class="btn-demo">
+              Cek Demo Live Stripmax ↗
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ALUR PEMESANAN -->
+  <section class="bg-sky">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag">Cara Kerja Praktis</span>
+        <h2>4 Langkah Mudah Terima Beres</h2>
+      </div>
+      <div class="steps-grid">
+        <div class="step-card">
+          <span class="step-num">LANGKAH 1</span>
+          <h4>Kirim Data Produk</h4>
+          <p>Isi form di bawah lalu kirim foto produk, daftar harga, dan keunggulan usaha lewat WhatsApp.</p>
+        </div>
+        <div class="step-card">
+          <span class="step-num">LANGKAH 2</span>
+          <h4>Proses Perancangan</h4>
+          <p>Tim Gaslaris merakit desain halaman yang rapi, kontras, dan ramah dibuka lewat smartphone.</p>
+        </div>
+        <div class="step-card">
+          <span class="step-num">LANGKAH 3</span>
+          <h4>Cek Link Preview</h4>
+          <p>Anda cek langsung tampilan dan tombol order di HP Anda. Jika ada koreksi minor, langsung kami rapikan.</p>
+        </div>
+        <div class="step-card">
+          <span class="step-num">LANGKAH 4</span>
+          <h4>Siap Pakai Jualan</h4>
+          <p>Link aktif siap dipasang di iklan Meta Ads, bio TikTok/Instagram, maupun disebar ke WhatsApp.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HARGA PROMO AKHIR TAHUN -->
+  <section id="harga">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag">Penawaran Terbatas</span>
+        <h2>Investasi Terjangkau untuk Naikkan Penjualan</h2>
+      </div>
+
+      <div class="pricing-card">
+        <div class="pricing-header">
+          <span class="promo-ribbon">🎉 Promo Akhir Tahun</span>
+          <h3>Paket Landing Page UMKM Siap Jualan</h3>
+          <div class="price-old">Harga Normal: Rp 499.000</div>
+          <div class="price-now">Rp 299.000</div>
+          <div class="price-note">Sekali Bayar • Tanpa Biaya Sewa Bulanan</div>
+        </div>
+        <div class="pricing-body">
+          <ul class="pricing-list">
+            <li>1 Halaman Landing Page Profesional (Mobile-First & Cepat)</li>
+            <li>Desain Warna Disesuaikan dengan Identitas Brand Anda</li>
+            <li>Susunan Penawaran Produk, Keunggulan & Pilihan Paket Harga</li>
+            <li>Form & Tombol Order Otomatis Masuk ke WhatsApp Anda</li>
+            <li>Gratis Hosting Ringan Aktif (Tanpa Biaya Perpanjangan)</li>
+            <li>Gratis Revisi Minor Teks/Harga (Maksimal 2x)</li>
+          </ul>
+          <a href="#order" class="btn-primary" style="width: 100%; text-align: center;">Ambil Harga Promo Rp 299.000</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FORM PEMESANAN KE WHATSAPP -->
+  <section id="order" class="bg-sky">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-tag">Mulai Sekarang</span>
+        <h2>Amankan Slot Promo Akhir Tahun</h2>
+        <p>Isi data singkat di bawah ini untuk langsung terhubung dengan admin Gaslaris di WhatsApp.</p>
+      </div>
+
+      <div class="order-box">
+        <form id="waOrderForm">
+          <div class="form-group">
+            <label for="nama">Nama Anda</label>
+            <input type="text" id="nama" placeholder="Contoh: Budi Santoso" required />
+          </div>
+          <div class="form-group">
+            <label for="usaha">Nama Usaha / Produk</label>
+            <input type="text" id="usaha" placeholder="Contoh: Keripik Pedas Maicih / Konveksi Kaos" required />
+          </div>
+          <div class="form-group">
+            <label for="kategori">Kategori Usaha</label>
+            <select id="kategori">
+              <option value="Produk Fisik / Barang">Produk Fisik / Barang</option>
+              <option value="Kuliner / Makanan & Minuman">Kuliner / Makanan & Minuman</option>
+              <option value="Fashion / Konveksi / Sablon">Fashion / Konveksi / Sablon</option>
+              <option value="Jasa / Layanan Lokal">Jasa / Layanan Lokal</option>
+              <option value="Lainnya">Lainnya</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="catatan">Catatan Tambahan (Opsional)</label>
+            <textarea id="catatan" rows="3" placeholder="Contoh: Mau fokus untuk iklan Facebook Ads & order COD"></textarea>
+          </div>
+          <button type="submit" class="btn-submit">Kirim & Konsultasi via WhatsApp →</button>
+          <p class="form-helper">Harga Promo Akhir Tahun <strong>Rp 299.000</strong> (Normal Rp 499.000) otomatis tercatat di pesan WhatsApp.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <p><strong>Gaslaris</strong> — Jasa Pembuatan Landing Page UMKM Cepat & Siap Closing</p>
+      <p style="margin-top: 6px; font-size: 0.78rem;">© 2026 Gaslaris. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- SCRIPT WHATSAPP REDIRECT -->
+  <script>
+    const NOMOR_WA_ADMIN = "6282245800129";
+
+    document.getElementById("waOrderForm").addEventListener("submit", function(e) {
+      e.preventDefault();
+
+      const nama = document.getElementById("nama").value.trim();
+      const usaha = document.getElementById("usaha").value.trim();
+      const kategori = document.getElementById("kategori").value;
+      const catatan = document.getElementById("catatan").value.trim();
+
+      let pesan = `Halo Admin *Gaslaris*, saya mau ambil *Promo Akhir Tahun Landing Page UMKM (Rp 299.000)*.\n\n`;
+      pesan += `*Data Pemesan:*\n`;
+      pesan += `• Nama: ${nama}\n`;
+      pesan += `• Nama Usaha/Produk: ${usaha}\n`;
+      pesan += `• Kategori: ${kategori}\n`;
+      if (catatan) {
+        pesan += `• Catatan: ${catatan}\n`;
+      }
+      pesan += `\nMohon info langkah selanjutnya untuk kirim materi produk ya. Terima kasih!`;
+
+      const urlWa = `https://wa.me/${NOMOR_WA_ADMIN}?text=${encodeURIComponent(pesan)}`;
+      window.open(urlWa, "_blank");
+    });
+  </script>
+
+</body>
+</html>
